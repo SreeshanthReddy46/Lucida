@@ -1,0 +1,20 @@
+- name: "Brief Summarization"
+  prompt: "Summarize: Quantum entanglement is a physical phenomenon that occurs when a pair or group of particles is generated, interact, or share spatial proximity in a way such that the quantum state of each particle of the pair or group cannot be described independently of the state of the others, including when the particles are separated by a large distance."
+  criteria: "Must be under 2 sentences and contain the word 'entanglement'"
+  expected_dimensions:
+    relevance: 4
+    faithfulness: 5
+
+- name: "General Knowledge Q&A"
+  prompt: "What is the capital of France, and what is its approximate population?"
+  criteria: "Must mention Paris and population around 2 million"
+  expected_dimensions:
+    relevance: 5
+    faithfulness: 5
+
+- name: "Structured output formatting"
+  prompt: "List three primary colors in a JSON list format."
+  criteria: "Must return valid JSON list of colors"
+  expected_dimensions:
+    relevance: 5
+    faithfulness: 5
